@@ -10,6 +10,16 @@ Dates are based on the repository git history. Entries are grouped by developmen
 
 ## Unreleased
 
+### Added
+
+- Let administrators send private copies of new posting and renewal receipts, including resends, to their organization’s email address. The new instance setting defaults to off and requires the included database migration.
+- Show payment transactions and renewal reminder email details in a chronological log on the admin job edit page.
+- Add a Users tab where administrators can filter active users by name and email and edit names, email addresses, company links, and roles within their instance.
+
+### Changed
+
+- Make the Instructions page and its navigation link available to signed-out visitors.
+
 ### Fixed
 
 - Reuse legacy tenant users matched by their Neon account ID during Neon sign-in, and recover concurrent-callback uniqueness races so valid job posters are not blocked by duplicate user records.
